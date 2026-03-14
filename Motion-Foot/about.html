@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" type="image/png" href="images\MotionLogo.png">
+    <title>About Us | Motion Foot</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-page="about">
+
+    <canvas id="vfxCanvas"></canvas>    
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top shadow-sm" id="navbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary-blue d-flex align-items-center" href="index.html">
+                <img src="images\Motion Foot_logo.png" height="65" width="120" alt="Motion Foot Logo" class="me-2">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <a href="contact.html" class="btn btn-primary-blue ms-lg-3 rounded-pill px-4">Apply Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-5 mt-5 pb-4 text-center animate-on-scroll" style="padding-top: 120px !important;">
+        <h1 class="display-4 fw-bold text-primary-blue">About Motion Foot</h1>
+        <div class="title-underline bg-primary-yellow mx-auto"></div>
+    </section>
+
+    <section class="py-5 bg-white mb-5 glass-section">
+        <div class="container animate-on-scroll">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div id="classroomCarousel" class="carousel slide shadow-lg rounded-4 overflow-hidden border-yellow"
+                        data-bs-ride="carousel">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#classroomCarousel" data-bs-slide-to="0"
+                                class="active" aria-current="true"></button>
+                            <button type="button" data-bs-target="#classroomCarousel" data-bs-slide-to="1"></button>
+                            <button type="button" data-bs-target="#classroomCarousel" data-bs-slide-to="2"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active" data-bs-interval="3000">
+                                <img src="images\environment1.jpeg" class="d-block w-100 img-fluid" alt="Classroom 1">
+                            </div>
+                            <div class="carousel-item" data-bs-interval="3000">
+                                <img src="images\graphics.jpeg" class="d-block w-100 img-fluid" alt="Classroom 2">
+                            </div>
+                            <div class="carousel-item" data-bs-interval="3000">
+                                <img src="images\teaching.jpeg" class="d-block w-100 img-fluid" alt="Teaching">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 px-lg-5 mt-4 mt-lg-0">
+                    <h2 class="fw-bold text-primary-blue mb-4">Shaping Creative Futures</h2>
+                    <p class="fs-5 text-muted">At Motion Foot School of Design and Animation, we focus on practical,
+                        career-oriented learning that prepares students for the real creative industry.</p>
+                    <p class="fs-5 text-muted mb-4">Start your journey in animation, design, and VFX with expert
+                        guidance, high-end studio setups, and industry-level software training.</p>
+                    <a href="https://wa.me/919175311955" target="_blank"
+                        class="btn btn-outline-success btn-lg rounded-pill fw-bold"
+                        style="border: 2px solid #25d366; color: #25d366;">
+                        <i class="fab fa-whatsapp me-2"></i> Chat with our Experts
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-light glass-section mb-5">
+        <div class="container animate-on-scroll">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-primary-blue">Our Infrastructure</h2>
+                <div class="title-underline bg-primary-yellow mx-auto"></div>
+            </div>
+            <div class="row g-4 text-center">
+                <div class="col-md-4">
+                    <div class="p-4 bg-white rounded-4 shadow-sm h-100 hover-zoom">
+                        <i class="fas fa-desktop fs-1 text-primary-blue mb-3"></i>
+                        <h5 class="fw-bold">High-End PCs</h5>
+                        <p class="text-muted small">Industry-standard workstations for rendering and VFX.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 bg-white rounded-4 shadow-sm h-100 hover-zoom">
+                        <i class="fas fa-video fs-1 text-primary-blue mb-3"></i>
+                        <h5 class="fw-bold">Green Screen Studio</h5>
+                        <p class="text-muted small">Dedicated studio for live-action VFX and compositing.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 bg-white rounded-4 shadow-sm h-100 hover-zoom">
+                        <i class="fas fa-chalkboard-teacher fs-1 text-primary-blue mb-3"></i>
+                        <h5 class="fw-bold">Smart Classrooms</h5>
+                        <p class="text-muted small">Interactive learning environments for creative studies.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-white glass-section mb-5">
+        <div class="container animate-on-scroll">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-primary-blue">Meet Our Mentors</h2>
+                <div class="title-underline bg-primary-yellow mx-auto"></div>
+                <p class="text-muted mt-3">Learn directly from industry experienced professionals.</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-6 col-lg-4 text-center">
+                    <div class="card border-0 shadow-sm rounded-4 pt-4 hover-zoom h-100 bg-light">
+                        <img src="images\demo-img.jpg" alt="Faculty" class="rounded-circle mx-auto border-yellow shadow"
+                            style="width: 150px; height: 150px; object-fit: cover;">
+                        <div class="card-body">
+                            <h4 class="fw-bold text-primary-blue mb-1">Amit Sharma</h4>
+                            <p class="text-primary-yellow fw-bold mb-3">Head of 3D Animation</p>
+                            <p class="text-muted small">8+ years of industry experience working with top gaming studios.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 text-center">
+                    <div class="card border-0 shadow-sm rounded-4 pt-4 hover-zoom h-100 bg-light">
+                        <img src="images\neha-img.jpg" alt="Faculty" class="rounded-circle mx-auto border-yellow shadow"
+                            style="width: 150px; height: 150px; object-fit: cover;">
+                        <div class="card-body">
+                            <h4 class="fw-bold text-primary-blue mb-1">Neha Verma</h4>
+                            <p class="text-primary-yellow fw-bold mb-3">VFX & Compositing Lead</p>
+                            <p class="text-muted small">VFX artist with credits in multiple regional and national films.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 text-center">
+                    <div class="card border-0 shadow-sm rounded-4 pt-4 hover-zoom h-100 bg-light">
+                        <img src="images\demo-img2.jpg" alt="Faculty" class="rounded-circle mx-auto border-yellow shadow"
+                            style="width: 150px; height: 150px; object-fit: cover;">
+                        <div class="card-body">
+                            <h4 class="fw-bold text-primary-blue mb-1">Rahul Desai</h4>
+                            <p class="text-primary-yellow fw-bold mb-3">Graphic Design Mentor</p>
+                            <p class="text-muted small">Specializes in branding, digital media, and UI/UX design.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-light glass-section mb-5">
+        <div class="container animate-on-scroll">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-primary-blue">Campus Gallery</h2>
+                <div class="title-underline bg-primary-yellow mx-auto"></div>
+            </div>
+            <div class="row g-3">
+                <div class="col-md-4"><img src="images\environment1.jpeg" class="img-fluid rounded-4 shadow hover-zoom"></div>
+                <div class="col-md-4"><img src="images\environment2.jpeg" class="img-fluid rounded-4 shadow hover-zoom"></div>
+                <div class="col-md-4"><img src="images\graphics.jpeg" class="img-fluid rounded-4 shadow hover-zoom"></div>
+                <div class="col-md-6"><img src="images\classroom1.jpeg" class="img-fluid rounded-4 shadow hover-zoom"></div>
+                <div class="col-md-6"><img src="images\teaching.jpeg" class="img-fluid rounded-4 shadow hover-zoom"></div>
+            </div>
+        </div>
+    </section>
+
+    <div id="chatbot-wrapper">
+        <button id="chatbot-trigger" class="shadow-lg">
+            <i class="fas fa-comment-dots"></i>
+        </button>
+
+        <div id="chatbot-window" class="glass-section shadow-lg">
+            <div class="chat-header bg-primary-blue text-white p-3 d-flex justify-content-between align-items-center">
+                <h6 class="mb-0 fw-bold"><i class="fas fa-robot me-2 text-primary-yellow"></i> Motion Bot</h6>
+                <i class="fas fa-times fs-5" id="chatbot-close" style="cursor:pointer;"></i>
+            </div>
+
+            <div class="chat-body p-3" id="chat-body">
+                <div class="chat-msg bot-msg">
+                    Hi there! 👋 Welcome to Motion Foot. How can I help you today?
+                </div>
+                <div class="chat-options mt-2">
+                    <button class="chat-option-btn"
+                        onclick="sendQuickReply('Tell me about your Courses')">Courses</button>
+                    <button class="chat-option-btn" onclick="sendQuickReply('What is the Fee structure?')">Fees</button>
+                    <button class="chat-option-btn" onclick="sendQuickReply('How do I apply?')">Admission</button>
+                </div>
+            </div>
+
+            <div class="chat-footer p-2">
+                <div class="input-group">
+                    <input type="text" id="chat-input" class="form-control" placeholder="Type a message...">
+                    <button class="btn btn-primary-yellow" id="chat-send">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+     <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <div class="mb-3">
+                <a href="https://www.facebook.com/MotionFootSchoolofDesignandAnimation/" class=" me-3 fs-4"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/motionfoot_school_of_animation/" class="text-white me-3 fs-4"><i class="fab fa-instagram" style="color: rgb(241, 93, 93);"></i></a>
+                <!-- <a href="#" class="text-white me-3 fs-4"><i class="fab fa-youtube"></i></a> -->
+                <!-- <a href="#" class="text-white fs-4"><i class="fab fa-linkedin"></i></a> -->
+            </div>
+            <p class="mb-0 small">© Motion Foot School of Design and Animation | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/917774076503" target="_blank" class="floating-wa shadow-lg"><i
+            class="fab fa-whatsapp"></i></a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
